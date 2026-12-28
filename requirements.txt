@@ -9,3 +9,6 @@ PyJWT==2.1.0
 requests==2.26.0
 djoser==2.1.0
 django_filter==23.5
+
+# SimpleJWT 4.7 imports pkg_resources at startup.
+setuptools>=65,<81
